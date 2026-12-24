@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+  <link rel="stylesheet" crossorigin href="/assets/index-CR2Bhzq9.css">
+</head>
+
+<body class="flex justify-center items-center mt-32 bg-gray-600 font-serif">
+
+    <div class="box flex bg-red-600 rounded-4xl border border-white h-[69vh]">
+        <div class="left w-1/2">
+            <img class="rounded-l-3xl object-cover w-full h-full " src="https://images.unsplash.com/photo-1614064642639-e398cf05badb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                alt="">
+        </div>
+        <div class="right w-1/2 flex justify-center items-center flex-col ">
+            <h3 class="mb-6 text-2xl">Email & Password Validator</h3>
+            <form class="flex flex-col ">
+                <input class="border rounded-2xl w-80 h-9 px-2 bg-black text-white" type="text" id="email" placeholder="Email">
+                <small id="emailError"></small>
+                <br>
+                <input class="border rounded-2xl w-80 h-9 px-2 bg-black text-white " type="password" id="password" placeholder="password">
+                <small id="passwordError"></small>
+                <br>
+                <button class="bg-black text-white rounded-2xl w-80 h-8 mt-4 border-white border hover:bg-white hover:text-black hover:border-black" type="submit">Validate</button>
+                
+            </form>
+
+            <div class="mt-3" id="resultMessage"></div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html
